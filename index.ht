@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Our Christmas Tree 🎄</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;min-height:100vh;
+ background:radial-gradient(ellipse at top,#174b3a,#071b19 75%);
+ color:#fff;font-family:Georgia,serif;
+ text-align:center;overflow-x:hidden;
+}
+header{padding:35px 15px 5px}
+h1{font-size:35px;color:#f5d994;margin:8px}
+p{color:#d8e5d8}
+.scene{position:relative;width:310px;height:480px;margin:15px auto}
+.tree{
+ position:absolute;inset:35px 0 0;
+ background:linear-gradient(135deg,#23744a,#064329 70%);
+ clip-path:polygon(50% 0,65% 25%,59% 25%,80% 48%,70% 48%,96% 76%,4% 76%,30% 48%,20% 48%,41% 25%,35% 25%);
+ filter:drop-shadow(0 0 20px #52b77c);
+}
+.star{
+ position:absolute;top:0;left:50%;transform:translateX(-50%);
+ color:#ffe69b;font-size:54px;
+ text-shadow:0 0 20px #ffd56b,0 0 45px gold;
+ z-index:3;animation:glow 2s infinite alternate;
+}
+.trunk{
+ position:absolute;bottom:0;left:44%;
+ width:38px;height:75px;background:#754629;
+}
+.ornament{
+ position:absolute;width:22px;height:22px;
+ border-radius:50%;z-index:4;
+ background:radial-gradient(circle at 30% 25%,white,#e4b34c 35%,#9b5420);
+ box-shadow:0 0 12px #ffe7a2;
+ cursor:pointer;
+}
+.o1{top:125px;left:85px}.o2{top:165px;left:190px}
+.o3{top:225px;left:125px}.o4{top:265px;left:55px}
+.o5{top:300px;left:220px}.o6{top:350px;left:145px}
+.o7{top:195px;left:235px}.o8{top:370px;left:65px}
+button{
+ background:#d7b86e;color:#17291c;border:0;
+ border-radius:30px;padding:14px 25px;
+ font-size:16px;font-weight:bold;margin:8px;
+ cursor:pointer;
+}
+footer{padding:25px;color:#b9c9bb;font-size:13px}
+.snow{
+ position:fixed;top:-10px;color:white;
+ animation:fall linear infinite;pointer-events:none;
+}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+@keyframes glow{to{text-shadow:0 0 35px gold}}
+</style>
+</head>
+<body>
+<header>
+<div style="letter-spacing:5px;color:#e4c98a">A LITTLE MAGIC FOR EVERYONE</div>
+<h1>Our Christmas Tree</h1>
+<p>Every ornament holds a beautiful memory ♡</p>
+</header>
+<div class="scene">
+<div class="star">★</div>
+<div class="tree"></div>
+<div class="trunk"></div>
+<div class="ornament o1"></div>
+<div class="ornament o2"></div>
+<div class="ornament o3"></div>
+<div class="ornament o4"></div>
+<div class="ornament o5"></div>
+<div class="ornament o6"></div>
+<div class="ornament o7"></div>
+<div class="ornament o8"></div>
+</div>
+<h2 style="color:#f1dba7">Your memory belongs here</h2>
+<p>Let's make this tree magical together.</p>
+<button onclick="alert('Our memory wall is coming soon ♡')">
+Add your memory ✨
+</button>
+<footer>Made with love · Our Christmas Tree 2026</footer>
+<script>
+for(let i=0;i<45;i++){
+ let s=document.createElement('div');
+ s.className='snow';s.textContent='❄';
+ s.style.left=Math.random()*100+'%';
+ s.style.animationDuration=(5+Math.random()*9)+'s';
+ s.style.animationDelay=Math.random()*8+'s';
+ s.style.fontSize=(8+Math.random()*12)+'px';
+ document.body.appendChild(s);
+}
+</script>
+</body>
+</html>
